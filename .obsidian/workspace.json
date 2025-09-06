@@ -1,0 +1,203 @@
+{
+  "main": {
+    "id": "908793913078e8f8",
+    "type": "split",
+    "children": [
+      {
+        "id": "01ded1d06d8e8691",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a70405bd4845163",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2a72d91c80e411a2",
+    "type": "split",
+    "children": [
+      {
+        "id": "90bd59dbaeaa2099",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "215bb5f201384120",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "6985c89615ef5a8d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          },
+          {
+            "id": "735c4688570ed3d4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "20297efe9a95062e",
+    "type": "split",
+    "children": [
+      {
+        "id": "97e54efb25ca1a57",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aff2b6695338b7fc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "243541c84f4ea50e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Como usar o Obsidian.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Como usar o Obsidian"
+            }
+          },
+          {
+            "id": "ac9bf2f511480b8e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "00712fa96f107d23",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Como usar o Obsidian.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Como usar o Obsidian"
+            }
+          },
+          {
+            "id": "ebe8af285c02e9d5",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "workspaces:Gerenciar leiautes da área de trabalho": false
+    }
+  },
+  "active": "2a70405bd4845163",
+  "lastOpenFiles": [
+    "Angular/Diretivas/ngClass.md",
+    "Angular/Overview.md",
+    "Angular/Fundamento/Module.md",
+    "Angular/Fundamento/Component.md",
+    "Angular/Fundamento/O que é o Angular.md",
+    "Angular/Diretivas/ngStyle.md",
+    "Sem título.canvas",
+    "Angular/Data Biding/Property Binding.md",
+    "Angular/Diretivas",
+    "Angular/Data Biding/Event Binding.md",
+    "componente.md",
+    "Angular/Data Biding",
+    "Untitled.canvas",
+    "Angular/Estilização/View Encapsulation.md",
+    "Angular/Estilização",
+    "Pasted image 20250901190019.png",
+    "componentes.md",
+    "Angular/Fundamento",
+    "crie um link.md",
+    "Angular",
+    "Como usar o Obsidian.md"
+  ]
+}

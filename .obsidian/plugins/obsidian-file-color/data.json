@@ -1,0 +1,59 @@
+{
+  "cascadeColors": false,
+  "colorBackground": false,
+  "palette": [
+    {
+      "id": "GF92_YAnYGilSaCE8Uvw_",
+      "name": "red",
+      "value": "#ff0000"
+    },
+    {
+      "id": "QK0VoKlsL_GAUOCIkMan1",
+      "name": "blue",
+      "value": "#439efe"
+    },
+    {
+      "id": "r5v-_JMKl6tN_wjIdRsGN",
+      "name": "green",
+      "value": "#48fe85"
+    },
+    {
+      "id": "OnLI4IMS93EH5QwGT4vR1",
+      "name": "yellow",
+      "value": "#ffed75"
+    },
+    {
+      "id": "WBjId7Ars0Rga1ybS6bQU",
+      "name": "purple",
+      "value": "#c457ff"
+    },
+    {
+      "id": "tHDOrtNmq8STirLKrZGVJ",
+      "name": "pink",
+      "value": "#f894ff"
+    },
+    {
+      "id": "damM1RbJhpFrtDVa1Q8-g",
+      "name": "white",
+      "value": "#ffffff"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "Angular/Fundamento",
+      "color": "GF92_YAnYGilSaCE8Uvw_"
+    },
+    {
+      "path": "Angular/Estilização",
+      "color": "WBjId7Ars0Rga1ybS6bQU"
+    },
+    {
+      "path": "Angular/Data Biding",
+      "color": "QK0VoKlsL_GAUOCIkMan1"
+    },
+    {
+      "path": "Angular/Diretivas",
+      "color": "r5v-_JMKl6tN_wjIdRsGN"
+    }
+  ]
+}
