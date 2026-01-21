@@ -1,0 +1,2 @@
+## 1. Pasta Utils
+Serve como um **local centralizado para armazenar código utilitário** – funções, classes ou lógica que são **reutilizáveis**, **genéricas** e **não estão diretamente ligadas à regra de negócio específica da aplicação**.

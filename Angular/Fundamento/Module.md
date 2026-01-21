@@ -2,7 +2,7 @@ Um módulo em Angular é uma classe TypeScript decorada com `@NgModule()` que se
 
 - Agrupar componentes, diretivas, pipes e serviços relacionados
     
-- Definir limites de compilação
+- Definir limites de compilação(falo que todos os outros componentes podem usar esse componentes com o exports)
     
 - Gerenciar escopo de funcionalidades
 

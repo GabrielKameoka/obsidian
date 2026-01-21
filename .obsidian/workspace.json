@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "01ded1d06d8e8691",
+        "id": "836fe2df2705dfaa",
         "type": "tabs",
         "children": [
           {
-            "id": "2a70405bd4845163",
+            "id": "6f0f4861226964de",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "type": "markdown",
+              "state": {
+                "file": "ASP.NET web API/AutoMapper/🎯 O que é o AutoMapper?.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🎯 O que é o AutoMapper?"
             }
           }
         ]
@@ -44,7 +48,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Procurar"
+              "title": "Search"
             }
           },
           {
@@ -54,7 +58,7 @@
               "type": "bookmarks",
               "state": {},
               "icon": "lucide-bookmark",
-              "title": "Marcadores"
+              "title": "Bookmarks"
             }
           },
           {
@@ -67,7 +71,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Explorador de arquivos"
+              "title": "Files"
             }
           }
         ],
@@ -153,8 +157,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           }
         ]
@@ -166,38 +170,57 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Abrir a troca rápida": false,
-      "graph:Abrir visualização em gráfico": false,
-      "canvas:Criar novo canvas": false,
-      "daily-notes:Abrir a nota de hoje": false,
-      "templates:Inserir modelo": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false,
-      "workspaces:Gerenciar leiautes da área de trabalho": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "workspaces:Manage workspace layouts": false,
+      "bases:Create new base": false
     }
   },
-  "active": "2a70405bd4845163",
+  "active": "6f0f4861226964de",
   "lastOpenFiles": [
-    "Angular/Diretivas/ngClass.md",
-    "Angular/Overview.md",
-    "Angular/Fundamento/Module.md",
-    "Angular/Fundamento/Component.md",
-    "Angular/Fundamento/O que é o Angular.md",
-    "Angular/Diretivas/ngStyle.md",
-    "Sem título.canvas",
-    "Angular/Data Biding/Property Binding.md",
-    "Angular/Diretivas",
+    "CSharp-POO/Tipos de valor vs. tipos de referência/O que são tipos valor?.md",
+    "ASP.NET web API/AutoMapper/🎯 O que é o AutoMapper?.md",
+    "CSharp-POO",
+    "ASP.NET web API/AutoMapper",
+    "ASP.NET web API/Testes/Testes Unitários/Para que serve?.md",
+    "CSharp-POO/Tipos de valor vs. tipos de referência",
+    "Programação Orientada a Objetos/o que é POO.md",
+    "Entrevistas/Perguntas/CSharp Essencial.md",
+    "Programação Orientada a Objetos",
+    "ASP.NET web API/JWT/Fluxo JWT.md",
+    "ASP.NET web API/Fundamentos/Injeção de Dependêcia/O que é Dependência?.md",
+    "ASP.NET web API/Testes/Testes Unitários",
+    "ASP.NET web API/Testes",
+    "ASP.NET web API/JWT/O que é JWT?.md",
+    "ASP.NET web API/Fundamentos/Injeção de Dependêcia",
+    "ASP.NET web API/Fundamentos",
+    "ASP.NET web API/JWT/Três partes do JWT.md",
+    "ASP.NET web API/JWT/Dois tipos de chaves.md",
+    "Header.md",
+    "ASP.NET web API/JWT/Payload.md",
+    "ASP.NET web API/JWT/Header.md",
+    "Angular/Fundamento/DOM(Document Object Model).md",
+    "ASP.NET web API/JWT",
+    "Angular/Fundamento/@ViewChild.md",
+    "Estrutura de dados e algoritimo/Big O/O que é Big O?.md",
     "Angular/Data Biding/Event Binding.md",
-    "componente.md",
-    "Angular/Data Biding",
+    "Angular/Fundamento/TwoWayDataBiding.md",
+    "Angular/Overview.md",
+    "Estrutura de dados e algoritimo/Big O/Complexidades",
+    "Entrevistas/Perguntas/CSharp essencial/Untitled.md",
+    "Entrevistas/Untitled.md",
+    "ASP.NET web API/Clean Architecture/CQRS.md",
+    "ASP.NET web API/Clean Architecture/Onion Architecture.md",
+    "ASP.NET web API/Clean Architecture/O que é Clean Architecture?.md",
+    "ASP.NET web API/Clean Architecture/Repository Pattern.md",
+    "ASP.NET web API/Clean Architecture/Serviços de Domínio.md",
+    "ASP.NET web API/Clean Architecture/src/Pasted image 20251113201912.png",
+    "Sem título.canvas",
     "Untitled.canvas",
-    "Angular/Estilização/View Encapsulation.md",
-    "Angular/Estilização",
-    "Pasted image 20250901190019.png",
-    "componentes.md",
-    "Angular/Fundamento",
-    "crie um link.md",
-    "Angular",
-    "Como usar o Obsidian.md"
+    "Pasted image 20250901190019.png"
   ]
 }

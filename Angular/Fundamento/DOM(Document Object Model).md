@@ -1,0 +1,1 @@
+O **DOM (Document Object Model)** é uma representação em forma de árvore de um documento HTML ou XML, criada pelo navegador. Ele permite que linguagens como **JavaScript** acessem, manipulem e modifiquem elementos da página em tempo real.
